@@ -18,7 +18,3 @@ public:
 };
 
 #endif // DATA_PROCESSOR_H
-
-# Update 1759777362904088142 - 16472
-
-# Update 1759777362950213787 - 22902
